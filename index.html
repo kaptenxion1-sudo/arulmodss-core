@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ARULMODSS CORE</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        body { background: #0f172a; color: #ffffff; font-family: sans-serif; }
+        .card-bg { background: #1e293b; border-radius: 20px; border: 1px solid #334155; }
+        .btn-menu { background: #1e293b; border: 1px solid #3b82f6; border-radius: 12px; padding: 10px; }
+        .sidebar { background: #0f172a; border-left: 1px solid #334155; width: 280px; position: fixed; right: 0; top: 0; height: 100%; transform: translateX(100%); transition: 0.3s; z-index: 100; }
+        .sidebar.active { transform: translateX(0); }
+    </style>
+</head>
+<body class="p-5">
+
+    <div class="flex justify-end mb-8">
+        <button onclick="toggleMenu()" class="btn-menu text-blue-500 text-2xl">
+            <i class="fa fa-bars"></i>
+        </button>
+    </div>
+
+    <div class="text-center mb-10">
+        <div class="inline-block relative mb-4">
+            <div class="w-24 h-24 rounded-full border-4 border-blue-600 flex items-center justify-center">
+                <span class="text-4xl font-bold text-blue-500">A</span>
+            </div>
+        </div>
+        <h1 class="text-3xl font-black text-blue-500 tracking-tighter uppercase">ArulMods</h1>
+        <p class="text-gray-400 text-sm mt-1 uppercase tracking-widest italic">Pelajar | Developer | Indonesia</p>
+        
+        <div class="mt-6 bg-[#1e293b]/50 border border-blue-900 px-6 py-2 rounded-full inline-block text-blue-300 text-sm">
+            ∞ hari menuju ulang tahun!
+        </div>
+    </div>
+
+    <div class="card-bg p-8 mb-6">
+        <h2 class="text-2xl font-bold text-blue-500 mb-4">Tentang Saya</h2>
+        <p class="text-gray-300 leading-relaxed">
+            Halo! Nama saya **Arul**, seorang pelajar berusia 17 tahun dari Indonesia. Saya memiliki passion di bidang pengembangan software dan senang mempelajari teknologi baru.
+        </p>
+        <p class="text-gray-300 leading-relaxed mt-4">
+            Saat ini saya fokus mengembangkan skill pemrograman dan berharap bisa menjadi developer profesional di masa depan.
+        </p>
+    </div>
+
+    <div class="card-bg p-6 mb-6">
+        <h2 class="text-2xl font-bold text-blue-500 mb-6 text-center">My ngoding</h2>
+        <div class="w-full aspect-square bg-[#0f172a] rounded-xl mb-6 border border-gray-700 flex items-center justify-center text-gray-500 overflow-hidden">
+            <img src="https://via.placeholder.com/400" alt="Arul Photo" class="w-full h-full object-cover">
+        </div>
+        <div class="text-center">
+            <h3 class="text-xl font-bold text-blue-400 uppercase">ArulMods</h3>
+            <div class="flex justify-around text-gray-400 text-sm mt-2 border-t border-gray-700 pt-4">
+                <span>17th</span>
+                <span>29 Nov</span>
+            </div>
+            <p class="mt-2 text-blue-300 font-bold italic underline">Kang Ngoding</p>
+        </div>
+    </div>
+
+    <div class="card-bg p-8 mb-10">
+        <h2 class="text-2xl font-bold text-blue-500 mb-4">Tentang Ngoding</h2>
+        <p class="text-gray-300 italic font-light leading-relaxed">
+            "Ngoding itu ngajarin kita banyak hal. Gagal compile? Biasa. Error? Santai. Semua itu cuma bagian dari proses belajar. Sama kayak hidup, gak semua hal langsung berhasil. Kadang kita harus nge-'debug' diri sendiri, hapus kebiasaan buruk, perbaiki logika, terus coba lagi. Jadi kalau hari ini kamu lagi error, jangan nyerah. Besok mungkin udah sukses di-run tanpa bug."
+        </p>
+    </div>
+
+    <div id="menuSidebar" class="sidebar p-6 shadow-2xl overflow-y-auto">
+        <div class="flex justify-between items-center mb-8">
+            <h2 class="text-2xl font-bold text-white">Menu</h2>
+            <button onclick="toggleMenu()" class="text-3xl text-blue-500 font-bold">&times;</button>
+        </div>
+        <ul class="space-y-4 text-gray-300 font-medium">
+            <li class="flex items-center p-3 hover:bg-gray-800 rounded cursor-pointer"><i class="fa fa-folder text-yellow-500 mr-3"></i> Portofolio Arul</li>
+            <li class="flex items-center p-3 hover:bg-gray-800 rounded cursor-pointer"><i class="fa fa-cloud text-blue-400 mr-3"></i> Arul Cloud</li>
+            <li class="flex items-center p-3 hover:bg-gray-800 rounded cursor-pointer"><i class="fa fa-mobile-alt text-blue-300 mr-3"></i> Web to apk arul</li>
+            <li class="flex items-center p-3 hover:bg-gray-800 rounded cursor-pointer"><i class="fa fa-lock text-yellow-600 mr-3"></i> Encode Hard JS</li>
+            <li class="flex items-center p-3 hover:bg-gray-800 rounded cursor-pointer"><i class="fa fa-search text-blue-500 mr-3"></i> Scan Phishing</li>
+            <li class="flex items-center p-3 hover:bg-gray-800 rounded cursor-pointer"><i class="fa fa-music text-blue-400 mr-3"></i> Search Lagu</li>
+            <li class="flex items-center p-3 hover:bg-gray-800 rounded cursor-pointer"><i class="fa fa-file-alt text-blue-200 mr-3"></i> Get Code</li>
+            <li class="flex items-center p-3 hover:bg-gray-800 rounded cursor-pointer"><i class="fa fa-robot text-gray-400 mr-3"></i> Chat Bot DeepSeek</li>
+            <li class="flex items-center p-3 hover:bg-gray-800 rounded cursor-pointer"><i class="fa fa-download text-orange-500 mr-3"></i> TikTok Downloader</li>
+            <li class="flex items-center p-3 hover:bg-gray-800 rounded cursor-pointer"><i class="fa fa-shield-alt text-yellow-500 mr-3"></i> ENC HTML</li>
+            <li class="flex items-center p-3 hover:bg-gray-800 rounded cursor-pointer"><i class="fa fa-rocket text-red-500 mr-3"></i> Deploy HTML</li>
+        </ul>
+    </div>
+
+    <script>
+        function toggleMenu() {
+            document.getElementById('menuSidebar').classList.toggle('active');
+        }
+    </script>
+</body>
+</html>
